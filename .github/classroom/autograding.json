@@ -1,0 +1,184 @@
+{
+  "tests": [
+    {
+      "name": "Check for SignUpScreen input fields - EMAIL input field",
+      "setup": "",
+      "run": "npm test -- -t 'should have an EMAIL input field'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Check for SignUpScreen input fields - BIRTH DATE input field",
+      "setup": "",
+      "run": "npm test -- -t 'should have a BIRTH DATE input field'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Check for SignUpScreen input fields - PHONE input field",
+      "setup": "",
+      "run": "npm test -- -t 'should have a PHONE input field'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Check for SignUpScreen input fields - COUNTRY CODES dropdown list",
+      "setup": "",
+      "run": "npm test -- -t 'should have a COUNTRY CODES dropdown list'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Check for SignUpScreen input fields - PASSWORD input field",
+      "setup": "",
+      "run": "npm test -- -t 'should have a PASSWORD input field'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Check for SignUpScreen input fields - CONFIRM PASSWORD input field",
+      "setup": "",
+      "run": "npm test -- -t 'should have a CONFIRM PASSWORD input field'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 5
+    },
+    {
+      "name": "Check for checkbox elements - two checkboxes",
+      "setup": "",
+      "run": "npm test -- -t 'should have two checkboxes'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Check for checkbox elements - SMS consent checkbox",
+      "setup": "",
+      "run": "npm test -- -t 'should have a checkbox for SMS consent'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 2
+    },
+    {
+      "name": "Check for checkbox elements - terms and conditions checkbox",
+      "setup": "",
+      "run": "npm test -- -t 'should have a checkbox for terms and conditions'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 2
+    },
+    {
+      "name": "Check for checkbox elements - PRIVACY POLICY mention",
+      "setup": "",
+      "run": "npm test -- -t 'should mention the PRIVACY POLICY'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 2
+    },
+    {
+      "name": "Check for checkbox elements - TERMS OF USE mention",
+      "setup": "",
+      "run": "npm test -- -t 'should mention the TERMS OF USE'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 2
+    },
+    {
+      "name": "Check for checkbox elements - COOKIE POLICY mention",
+      "setup": "",
+      "run": "npm test -- -t 'should mention the COOKIE POLICY'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 2
+    },
+    {
+      "name": "Check for SignUpScreen functionality - US country code selected by default",
+      "setup": "",
+      "run": "npm test -- -t 'should have the US country code selected by default'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Check for SignUpScreen functionality - secure text entry for password fields",
+      "setup": "",
+      "run": "npm test -- -t 'should have secure text entry for password fields'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Check for SignUpScreen functionality - toggle for password/confirm password visibility",
+      "setup": "",
+      "run": "npm test -- -t 'should have a toggle for password/confirm password visibility'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 20
+    },
+    {
+      "name": "Check for SignUpScreen functionality - SIGN UP button",
+      "setup": "",
+      "run": "npm test -- -t 'should have a SIGN UP button'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 10
+    },
+    {
+      "name": "Check for SignUpScreen functionality - POST to https://dev.stedi.me/user",
+      "setup": "",
+      "run": "npm test -- -t 'should POST to https://dev.stedi.me/user upon successful submission'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 50
+    },
+    {
+      "name": "Check for SignUpScreen functionality - expected payload",
+      "setup": "",
+      "run": "npm test -- -t 'should POST the expected payload'",
+      "input": "",
+      "output": "",
+      "comparison": "exact",
+      "timeout": 10,
+      "points": 50
+    }
+  ]
+}
