@@ -20,7 +20,11 @@ const CheckBox = (props) => {
                 <MaterialCommunityIcons
                     name={iconName} size={24} color={props.checkBoxColor} />
             </Pressable>
-            <Text style={[props.titleStyle, styles.title]}>{props.title}</Text>
+            {props.children ? (
+                <View style={{ flex: 1 }}>{props.children}</View>
+            ) : (
+                <Text style={[props.titleStyle, styles.title]}>{props.title}</Text>
+            )}
         </View>
     );
 };

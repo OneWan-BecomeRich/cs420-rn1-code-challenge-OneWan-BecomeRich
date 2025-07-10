@@ -257,3 +257,5 @@ export const CountryCodesList = countryCodesList.map(({name, code, alpha2}) => (
     value: alpha2,
     flag: getCountryFlagEmoji(alpha2),
 }));
+
+export default countryCodesList;
